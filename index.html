@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Online Reva Maria Pardede</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">REVA MARIA PARDEDE</div>
+
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav id="nav-menu">
+    <a href="#home">Home</a>
+    <a href="#about">Tentang</a>
+    <a href="#skills">Keahlian</a>
+    <a href="#experience">Pengalaman</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+
+  <button id="themeBtn">Light Mode</button>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-image">
+    <img src="assets/images/foto-reva.JPG" alt="Foto Reva">
+  </div>
+
+  <div class="hero-content">
+    <h1>Reva Maria Pardede</h1>
+    <h2 id="typing"></h2>
+
+    <p>
+      Mahasiswa Sistem Informasi yang tertarik pada pengembangan web modern,
+      desain UI/UX, dan teknologi digital.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Email</h3>
+        <p>revamaria2074@gmail.com</p>
+      </div>
+
+      <div class="card">
+        <h3>Telepon</h3>
+        <p>082363128061</p>
+      </div>
+
+      <div class="card">
+        <h3>Lokasi</h3>
+        <p>Gresik, Jawa Timur</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>Tentang Saya</h2>
+  <p>
+    Saya merupakan mahasiswa UISI jurusan Sistem Informasi yang aktif,
+    mudah beradaptasi, dan memiliki semangat belajar tinggi.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Keahlian</h2>
+
+  <div class="skill">
+    <p>Komunikasi</p>
+    <div class="bar"><div class="fill fill1"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>Leadership</p>
+    <div class="bar"><div class="fill fill2"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>Kerja Tim</p>
+    <div class="bar"><div class="fill fill3"></div></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Pengalaman</h2>
+
+  <div class="timeline">
+    <div class="item">
+      <h3>Ketua Organisasi Teater Coret</h3>
+      <p>Memimpin kegiatan organisasi dan pementasan seni.</p>
+    </div>
+
+    <div class="item">
+      <h3>Anggota OSIS Divisi Humas</h3>
+      <p>Mengelola komunikasi dan koordinasi kegiatan sekolah.</p>
+    </div>
+
+    <div class="item">
+      <h3>Pegawai & Kasir RG Ponsel</h3>
+      <p>Melayani pelanggan dan mengelola transaksi harian.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Hubungi Saya</h2>
+
+  <form onsubmit="event.preventDefault(); alert('Pesan berhasil dikirim!');">
+    <input type="text" placeholder="Nama Lengkap" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Pesan"></textarea>
+    <button type="submit">Kirim</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Reva Maria Pardede</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
